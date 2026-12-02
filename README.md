@@ -2,9 +2,7 @@
 
 **English summary below.**
 
-Синтетические (полностью выдуманные) складские данные и описание аналитических методов для склада, запасов и логистики. Набор сделан при разработке программы **LOQMETRA Analytics** — локального приложения для Windows, которое считает ABC/XYZ, OTIF, оборачиваемость и другие показатели из Excel/CSV: <https://loqmetra.com>.
-
-Код программы здесь **не публикуется**: в репозитории только данные, описания и генератор учебного склада.
+Синтетические (полностью выдуманные) складские данные с готовыми ответами, задача с «ловушками» в данных и описание 51 аналитического метода для склада, запасов и логистики. Для учёбы, самопроверки расчётов в Excel/Python и тестирования аналитических инструментов.
 
 ## Что внутри
 
@@ -44,11 +42,13 @@ python sanity.py              # проверка целостности; «На�
 
 Данные и документы — **CC BY 4.0**, код генераторов — **MIT** (подробно в `LICENSE`). Все компании, люди и цифры вымышлены. Проект не связан ни с одним работодателем и ни с одной упомянутой в данных маркой.
 
+Наборы подготовлены при разработке LOQMETRA (loqmetra.com).
+
 ---
 
 ## English summary
 
-Open, fully synthetic warehouse / inventory / logistics datasets and a catalogue of 51 analytics methods, created while building **LOQMETRA Analytics**, a local Windows app for supply-chain analytics (<https://loqmetra.com>). The app's source code is not published here.
+Open, fully synthetic warehouse / inventory / logistics datasets with answer keys, a challenge dataset with hidden data-quality traps, and a catalogue of 51 analytics methods — for learning, checking your own Excel/Python calculations and testing analytics tools.
 
 - `docs/` — method catalogue (purpose, required fields, formula, assumptions, limits) and a shortened data dictionary (in Russian).
 - `data/abc-xyz/` — 200 SKUs × 24 months with the expected ABC / XYZ / ABC–XYZ answer (A ≤ 80 %, B ≤ 95 % cumulative value; X: CV ≤ 0.5, Y: CV ≤ 1.0, population SD; a missing month is not treated as zero).
@@ -56,4 +56,4 @@ Open, fully synthetic warehouse / inventory / logistics datasets and a catalogue
 - `challenges/dommelvaart/` — an export from a fictional spare-parts distributor with hidden data traps; no answer key.
 - `generators/warehouse-v2/` — deterministic generator of a complete synthetic warehouse (23 tables), plus an integrity check.
 
-Feedback is welcome in **Discussions** and **Issues**. Data and docs: CC BY 4.0; code: MIT. All companies, people and numbers are fictional.
+Feedback is welcome in **Discussions** and **Issues**. Data and docs: CC BY 4.0; code: MIT. All companies, people and numbers are fictional. Prepared while developing LOQMETRA (loqmetra.com).
